@@ -1,0 +1,10 @@
+# 빌드 결과물 / 작업 폴더 (build_openssl_win64.bat 실행 시 생성)
+Output/
+_work/
+
+# 압축 해제된 원본 소스 (openssl-3.5.10.tar.gz 를 풀면 동일)
+openssl-3.5.10/
+
+# 대용량 파일 - 다운로드 경로는 빌드방법_Orange8.md 참고
+*.zip
+*.tar.gz
